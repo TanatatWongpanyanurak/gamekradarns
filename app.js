@@ -42,7 +42,7 @@ app.post('/save', async (req, res) => {
           <div class="card mx-auto" style="max-width: 400px;">
             <div class="card-body">
               <h5 class="card-title">ข้อมูลที่บันทึก</h5>
-              <p><strong>ชื่อ:</strong> ${user.name}</p>
+              <p><strong>ชื่อจริง:</strong> ${user.name}</p>
               <p><strong>อีเมล:</strong> ${user.email}</p>
               <p><strong>เบอร์โทร:</strong> ${user.phone}</p>
               <a href="/" class="btn btn-primary w-100">กลับไปหน้าแรก</a>
